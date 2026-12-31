@@ -1,6 +1,6 @@
 {{ define "main" }}
 
-{{ $h := .Site.Data.homepage.hero }}
+{{ $h := hugo.Data.homepage.hero }}
 
 <!-- Journal Hero — 3 Column -->
 {{ $blogPosts := sort (where site.RegularPages "Section" "blog") "Date" "desc" }}
@@ -10,6 +10,20 @@
 {{ $featured := index $blogPosts 0 }}
 {{ $secondary := after 1 $blogPosts }}
 {{ $secondaryShow := first 4 $secondary }}
+
+<section class="heirloom-banner">
+    <div class="heirloom-banner-inner">
+        <div class="heirloom-banner-content">
+            <div class="heirloom-banner-label"><span class="heirloom-new-badge">NEW!</span> Introducing</div>
+            <h2 class="heirloom-banner-title">The Heirloom Portrait Experience</h2>
+            <p class="heirloom-banner-sub"><span class="heirloom-new-badge">Now offering on-site portrait printing for corporate events and weddings.</span></p>
+            <a href="/heirloom/" class="heirloom-banner-cta">Explore the Experience</a>
+        </div>
+        <video class="heirloom-banner-video" autoplay muted loop playsinline>
+            <source src="/videos/heirloom-banner.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
 
 <section class="journal-hero">
     
@@ -99,7 +113,7 @@
 <!-- Statement -->
 <section class="statement">
     <div class="statement-inner">
-        {{ $s := .Site.Data.homepage.statement }}
+        {{ $s := hugo.Data.homepage.statement }}
         <p class="statement-text"><strong>{{ $s.bold }}</strong> {{ $s.text }}</p>
         <div class="statement-line"></div>
     </div>
@@ -174,7 +188,7 @@
 
 <!-- About (Who's Behind the Camera) -->
 <section class="about-section">
-    {{ $a := .Site.Data.homepage.about }}
+    {{ $a := hugo.Data.homepage.about }}
     <div class="about-section-photo">
         <img src="{{ $a.photo }}" alt="{{ $a.photo_alt }}" loading="lazy">
     </div>
@@ -249,7 +263,7 @@
 
 <!-- Contact -->
 <section class="contact" id="contact">
-    {{ $c := .Site.Data.homepage.contact }}
+    {{ $c := hugo.Data.homepage.contact }}
     <div class="contact-label">{{ $c.label }}</div>
     <div class="contact-title">{{ $c.heading }}</div>
     <p class="contact-sub">{{ $c.paragraph }}</p>
@@ -263,10 +277,45 @@
     </form>
 </section>
 
+
+<!-- Heirloom Mobile Popup -->
+<div class="heirloom-popup-overlay" id="heirloomPopup">
+    <div class="heirloom-popup">
+        <div class="heirloom-popup-close" id="heirloomPopupClose">&times;</div>
+        <div class="heirloom-popup-label"><span class="heirloom-new-badge">NEW!</span> Introducing</div>
+        <div class="heirloom-popup-title">The Heirloom Portrait Experience</div>
+        <p class="heirloom-popup-sub">Now offering on-site portrait printing for corporate events and weddings.</p>
+        <a href="/heirloom/" class="heirloom-popup-cta">Learn More</a>
+    </div>
+</div>
+
 {{ end }}
 
 {{ define "scripts" }}
 <script>
+
+// Heirloom mobile popup
+(function(){
+    if(window.innerWidth > 900) return;
+    try {
+        if(sessionStorage.getItem('heirloom_popup_seen')) return;
+    } catch(e){}
+    var popup = document.getElementById('heirloomPopup');
+    if(!popup) return;
+    setTimeout(function(){
+        popup.classList.add('active');
+    }, 2000);
+    document.getElementById('heirloomPopupClose').addEventListener('click', function(){
+        popup.classList.remove('active');
+        try { sessionStorage.setItem('heirloom_popup_seen', '1'); } catch(e){}
+    });
+    popup.addEventListener('click', function(e){
+        if(e.target === popup){
+            popup.classList.remove('active');
+            try { sessionStorage.setItem('heirloom_popup_seen', '1'); } catch(e){}
+        }
+    });
+})();
 // POTD carousel
 var potdIdx = 0;
 var potdImgs = document.querySelectorAll('.potd-featured img');

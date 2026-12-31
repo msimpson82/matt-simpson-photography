@@ -36,8 +36,8 @@
                     <span>&middot;</span>
                     <span>{{ math.Round (div (countwords $featured.Content) 200.0) }} min read</span>
                 </div>
-                {{ if $featured.Params.description }}
-                <p class="blog-featured-desc">{{ $featured.Params.description }}</p>
+                {{ if $featured.Description }}
+                <p class="blog-featured-desc">{{ $featured.Description }}</p>
                 {{ end }}
             </div>
         </a>
@@ -98,8 +98,8 @@
                     <span>&middot;</span>
                     <span>{{ math.Round (div (countwords .Content) 200.0) }} min read</span>
                 </div>
-                {{ if .Params.description }}
-                <p class="blog-card-desc">{{ .Params.description }}</p>
+                {{ if .Description }}
+                <p class="blog-card-desc">{{ .Description }}</p>
                 {{ end }}
             </div>
         </a>

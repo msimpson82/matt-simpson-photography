@@ -85,7 +85,7 @@
         </div>
     </div>
     <div class="sp-gallery-grid">
-        {{ $gallery := site.Data.galleries.commercial }}
+        {{ $gallery := hugo.Data.galleries.commercial }}
         {{ $active := where $gallery.images "active" true }}
         {{ $sorted := sort $active "order" }}
         {{ range first ($gallery.display_count) $sorted }}

@@ -11,6 +11,7 @@
         {"@type":"Question","name":"Can I use the photos for marketing and social media?","acceptedAnswer":{"@type":"Answer","text":"Yes. You receive full usage rights for all delivered images. Use them on your website, social media, printed materials, and future event promotions."}},
         {"@type":"Question","name":"Do you shoot video at events?","acceptedAnswer":{"@type":"Answer","text":"My focus is photography. If you need video, I can recommend trusted videographers in Louisville who I've worked alongside at events."}},
         {"@type":"Question","name":"What does event photography cost?","acceptedAnswer":{"@type":"Answer","text":"Pricing depends on the type of event, duration, and deliverables. Reach out through the contact form for a quote tailored to your event."}},
+        {"@type":"Question","name":"Do you offer on-site printing at events?","acceptedAnswer":{"@type":"Answer","text":"Yes! It's called the Heirloom Portrait Experience — a full portrait station with professional lighting, a clean backdrop, and a print technician producing 5×7 prints in folios on the spot. Guests walk away with a printed portrait in seconds. Available for corporate events and weddings."}},
         {"@type":"Question","name":"Where do you cover events?","acceptedAnswer":{"@type":"Answer","text":"I cover events throughout Louisville, KY, Southern Indiana (Jeffersonville, New Albany, Clarksville), Lexington, KY, and surrounding areas within about 60 miles."}}
     ]
 }
@@ -36,7 +37,6 @@
         <div class="sp-hero-note">Louisville, KY</div>
     </div>
 </section>
-
 <!-- Teal Band CTA -->
 <style>
 @media (max-width: 768px) {
@@ -54,6 +54,23 @@
         <span class="band-cta-link">Read About It &rarr;</span>
     </div>
 </a>
+
+
+<!-- Heirloom Portrait Experience Banner -->
+<style>.page-events .heirloom-banner { padding: 0; } .page-events .heirloom-banner-inner { clip-path: none; max-width: 100%; } @media (max-width: 900px) { .page-events .heirloom-banner-content { width: 100%; } }</style>
+<section class="heirloom-banner">
+    <div class="heirloom-banner-inner">
+        <div class="heirloom-banner-content">
+            <div class="heirloom-banner-label"><span class="heirloom-new-badge">NEW!</span> Introducing</div>
+            <h2 class="heirloom-banner-title">The Heirloom Portrait Experience</h2>
+            <p class="heirloom-banner-sub"><span class="heirloom-new-badge">Now offering on-site portrait printing for corporate events and weddings.</span></p>
+            <a href="/heirloom/" class="heirloom-banner-cta">Explore the Experience</a>
+        </div>
+        <video class="heirloom-banner-video" autoplay muted loop playsinline>
+            <source src="/videos/heirloom-banner.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
 
 <!-- Statement -->
 <section class="statement">
@@ -85,7 +102,7 @@
         </div>
     </div>
     <div class="sp-gallery-grid">
-        {{ $gallery := site.Data.galleries.events }}
+        {{ $gallery := hugo.Data.galleries.events }}
         {{ $active := where $gallery.images "active" true }}
         {{ $sorted := sort $active "order" }}
         {{ range first ($gallery.display_count) $sorted }}
@@ -144,6 +161,12 @@
         <div class="svc-name">Galas &amp; Fundraisers</div>
         <div class="svc-desc">Black-tie events, charity galas, and fundraising dinners. I capture the elegance, the energy, and the people who make these events happen.</div>
         <div class="svc-arrow">&rarr;</div>
+    </div>
+        <div class="svc-row">
+        <div class="svc-num">05</div>
+        <div class="svc-name">On-Site Print Station</div>
+        <div class="svc-desc">The Heirloom Portrait Experience. Professional portraits taken and printed on-site — guests walk away with a keepsake in hand. Available as an add-on to any event package.</div>
+        <div class="svc-arrow"><a href="/heirloom/" style="color: inherit;">&rarr;</a></div>
     </div>
 </section>
 
@@ -224,6 +247,7 @@
         <div class="faq-item"><div class="faq-question">Can I use the photos for marketing and social media?</div><div class="faq-answer"><p>Yes. You receive full usage rights for all delivered images. Use them on your website, social media, printed materials, and future event promotions.</p></div></div>
         <div class="faq-item"><div class="faq-question">Do you shoot video at events?</div><div class="faq-answer"><p>My focus is photography. If you need video, I can recommend trusted videographers in Louisville who I've worked alongside at events.</p></div></div>
         <div class="faq-item"><div class="faq-question">What does event photography cost?</div><div class="faq-answer"><p>Pricing depends on the type of event, duration, and deliverables. Reach out through the contact form for a quote tailored to your event.</p></div></div>
+        <div class="faq-item"><div class="faq-question">Do you offer on-site printing at events?</div><div class="faq-answer"><p>Yes! It's called the Heirloom Portrait Experience — a full portrait station with professional lighting, a clean backdrop, and a print technician producing 5×7 prints in folios on the spot. Guests walk away with a printed portrait in seconds. It's available for corporate events and weddings. <a href="/heirloom/">Learn more and see pricing here.</a></p></div></div>
         <div class="faq-item"><div class="faq-question">Where do you cover events?</div><div class="faq-answer"><p>I cover events throughout Louisville, KY, Southern Indiana (Jeffersonville, New Albany, Clarksville), Lexington, KY, and surrounding areas within about 60 miles.</p></div></div>
     </div>
 </section>

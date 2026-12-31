@@ -16,11 +16,11 @@
     </script>
 
     <title>{{ if .IsHome }}Louisville Photographer | Headshots, Events &amp; Commercial | Matt Simpson Photography{{ else }}{{ .Title }} — Matt Simpson Photography{{ end }}</title>
-    {{ if .Params.description }}<meta name="description" content="{{ .Params.description }}">{{ else }}<meta name="description" content="Matt Simpson is a Louisville, KY photographer specializing in professional headshots, corporate event photography, and commercial photography for businesses throughout Louisville, Southern Indiana, and Lexington.">{{ end }}
+    {{ if .Description }}<meta name="description" content="{{ .Description }}">{{ else }}<meta name="description" content="Matt Simpson is a Louisville, KY photographer specializing in professional headshots, corporate event photography, and commercial photography for businesses throughout Louisville, Southern Indiana, and Lexington.">{{ end }}
 
     <!-- Open Graph -->
     <meta property="og:title" content="{{ if .IsHome }}Louisville Photographer | Matt Simpson Photography{{ else }}{{ .Title }} — Matt Simpson Photography{{ end }}">
-    <meta property="og:description" content="{{ if .Params.description }}{{ .Params.description }}{{ else }}Louisville, KY photographer specializing in professional headshots, event coverage, and commercial photography.{{ end }}">
+    <meta property="og:description" content="{{ if .Description }}{{ .Description }}{{ else }}Louisville, KY photographer specializing in professional headshots, event coverage, and commercial photography.{{ end }}">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mattsimpson.photography{{ .RelPermalink }}">
     <meta property="og:image" content="https://mattsimpson.photography/images/matt-1.jpg">
@@ -92,6 +92,7 @@
         <div class="nav-links">
             <a href="/headshot-photographer-louisville-ky/"{{ if eq .Params.body_class "page-headshots" }} class="active"{{ end }}>Headshots</a>
             <a href="/event-photographer-louisville-ky/"{{ if eq .Params.body_class "page-events" }} class="active"{{ end }}>Events</a>
+            <a href="/heirloom/"{{ if eq .Params.body_class "page-heirloom" }} class="active"{{ end }}>Print Station</a>
             <a href="/commercial-photographer-louisville-ky/"{{ if eq .Params.body_class "page-commercial" }} class="active"{{ end }}>Commercial</a>
             <a href="/#featured-projects">Galleries</a>
             <a href="/blog/"{{ if eq .Params.body_class "page-blog" }} class="active"{{ end }}>Blog</a>
@@ -113,6 +114,7 @@
             <li class="mobile-menu-section">Work</li>
             <li><a href="/headshot-photographer-louisville-ky/">Headshots</a></li>
             <li><a href="/event-photographer-louisville-ky/">Event Photography</a></li>
+            <li><a href="/heirloom/">Print Station</a></li>
             <li><a href="/commercial-photographer-louisville-ky/">Commercial</a></li>
             <li><a href="/#featured-projects">Featured Galleries</a></li>
             <li><a href="/blog/">Blog</a></li>

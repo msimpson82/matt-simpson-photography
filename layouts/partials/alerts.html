@@ -1,4 +1,4 @@
-{{ $alert := .Site.Data.alert }}
+{{ $alert := hugo.Data.alert }}
 
 {{ if $alert.banner.active }}
 <div class="alert-banner" id="alert-banner" data-slug="{{ $alert.banner.post_slug }}">

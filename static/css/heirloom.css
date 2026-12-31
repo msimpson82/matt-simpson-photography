@@ -1,0 +1,684 @@
+/* ========================================
+   HEIRLOOM PORTRAIT EXPERIENCE
+   ======================================== */
+
+/* --- Hero --- */
+.heirloom-hero {
+    padding: 220px var(--container-pad) 140px;
+    background: var(--dark);
+    color: #fff;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.heirloom-hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.heirloom-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.heirloom-hero-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.heirloom-hero-label {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 20px;
+}
+
+.heirloom-hero-title {
+    font-family: var(--font-display);
+    font-size: 5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    line-height: 1.05;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.heirloom-hero-sub {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-size: 1.3rem;
+    font-style: normal;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 36px;
+}
+
+.heirloom-hero-cta {
+    display: inline-block;
+    padding: 14px 36px;
+    background: #0A352B;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: none;
+    transition: background 0.3s;
+}
+
+.heirloom-hero-cta:hover {
+    background: #145a4b;
+}
+
+/* --- Section Title --- */
+.heirloom-section-title {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--dark);
+    margin-bottom: 16px;
+}
+
+/* --- Intro --- */
+.heirloom-intro {
+    padding: 80px var(--container-pad);
+    text-align: center;
+}
+
+.heirloom-intro-inner {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.heirloom-intro-text {
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+/* --- How It Works --- */
+.heirloom-how {
+    padding: 80px var(--container-pad);
+    background: var(--bg-alt, #f3f1ec);
+}
+
+.heirloom-how-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.heirloom-steps-list {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 var(--container-pad);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 80px;
+}
+
+.heirloom-step-item {
+    padding: 40px 0;
+    border-top: 2px solid var(--dark);
+}
+
+.heirloom-step-badge {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--teal);
+    border: 2px solid var(--teal);
+    padding: 6px 16px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.heirloom-step-heading {
+    font-family: var(--font-display);
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--dark);
+    margin-bottom: 16px;
+}
+
+.heirloom-step-body {
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--mid);
+}
+
+@media (max-width: 900px) {
+    .heirloom-steps-list {
+        grid-template-columns: 1fr;
+        gap: 0;
+        padding: 0 var(--container-pad-mobile);
+    }
+
+    .heirloom-step-heading {
+        font-size: 2rem;
+    }
+}
+
+/* --- Pricing --- */
+.heirloom-pricing {
+    padding: 80px var(--container-pad);
+}
+
+.heirloom-pricing-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.heirloom-pricing-sub {
+    font-family: var(--font-body);
+    font-size: 17px;
+    color: var(--mid);
+    margin-bottom: 36px;
+}
+
+/* Tabs */
+.heirloom-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 32px;
+    border-bottom: 2px solid #e5e2dc;
+}
+
+.heirloom-tab {
+    padding: 12px 28px;
+    background: none;
+    border: none;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--mid);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.heirloom-tab.active {
+    color: var(--teal);
+    border-bottom-color: var(--teal);
+}
+
+.heirloom-tab:hover {
+    color: var(--dark);
+}
+
+.heirloom-tab-content {
+    display: none;
+}
+
+.heirloom-tab-content.active {
+    display: block;
+}
+
+/* Price Table */
+.heirloom-price-table {
+    margin-bottom: 40px;
+}
+
+.heirloom-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px solid #e5e2dc;
+    font-family: var(--font-body);
+    font-size: 17px;
+    color: var(--dark);
+}
+
+.heirloom-price-header {
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--mid);
+    border-bottom: 2px solid var(--dark);
+}
+
+.heirloom-price {
+    font-weight: 700;
+    color: var(--dark);
+}
+
+/* Add-ons */
+.heirloom-addons-title {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.heirloom-addons {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.heirloom-addon {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e2dc;
+    gap: 24px;
+}
+
+.heirloom-addon-info strong {
+    font-family: var(--font-body);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--dark);
+    display: block;
+    margin-bottom: 6px;
+}
+
+.heirloom-addon-info p {
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: var(--mid);
+    line-height: 1.6;
+}
+
+.heirloom-addon-price {
+    font-family: var(--font-body);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--dark);
+    white-space: nowrap;
+    min-width: 120px;
+    text-align: right;
+}
+
+/* --- Terms --- */
+.heirloom-terms {
+    padding: 60px var(--container-pad);
+    background: var(--bg-alt, #f3f1ec);
+}
+
+.heirloom-terms-inner {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.heirloom-terms-inner p {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--mid);
+    margin-bottom: 16px;
+}
+
+.heirloom-booking-note {
+    font-weight: 700;
+    color: var(--dark) !important;
+    margin-top: 20px;
+}
+
+/* --- CTA --- */
+.heirloom-cta-section {
+    padding: 80px var(--container-pad);
+    text-align: center;
+    background: var(--dark);
+    color: #fff;
+}
+
+.heirloom-cta-inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.heirloom-cta-inner h2 {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.heirloom-cta-inner p {
+    font-family: var(--font-body);
+    font-size: 17px;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 28px;
+}
+
+.heirloom-cta-btn {
+    display: inline-block;
+    padding: 14px 36px;
+    background: #0A352B;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: background 0.3s;
+}
+
+.heirloom-cta-btn:hover {
+    background: #145a4b;
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+    .heirloom-hero {
+        padding: 120px var(--container-pad-mobile) 60px;
+    }
+
+    .heirloom-hero-title {
+        font-size: 3rem;
+    }
+
+    .heirloom-steps {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+
+    .heirloom-intro,
+    .heirloom-how,
+    .heirloom-pricing,
+    .heirloom-terms,
+    .heirloom-cta-section {
+        padding-left: var(--container-pad-mobile);
+        padding-right: var(--container-pad-mobile);
+    }
+}
+
+@media (max-width: 600px) {
+    .heirloom-hero-title {
+        font-size: 1.8rem;
+    }
+
+    .heirloom-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .heirloom-addon {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .heirloom-addon-price {
+        text-align: left;
+    }
+
+    .heirloom-tabs {
+        flex-direction: column;
+        border-bottom: none;
+        gap: 4px;
+    }
+
+    .heirloom-tab {
+        border-bottom: 2px solid #e5e2dc;
+        text-align: left;
+    }
+}
+
+/* --- Homepage Banner --- */
+.heirloom-banner {
+    padding: 110px var(--container-pad) 0;
+}
+
+.heirloom-banner-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: transparent;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 85%, 0 100%);
+}
+
+
+
+.heirloom-banner-content {
+    padding: 40px 52px 40px 52px;
+    width: 50%;
+    position: relative;
+    z-index: 2;
+    background: #0A352B;
+    
+}
+
+.heirloom-banner-label {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 10px;
+}
+
+.heirloom-banner-title {
+    font-family: var(--font-display);
+    font-size: 3.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.heirloom-banner-sub {
+    font-family: var(--font-body);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 20px;
+}
+
+.heirloom-banner-cta {
+    display: inline-block;
+    padding: 13px 32px;
+    background: transparent;
+    border: 1.5px solid rgba(255,255,255,0.5);
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    transition: border-color 0.3s, background 0.3s;
+}
+
+.heirloom-banner-cta:hover {
+    border-color: #fff;
+    background: rgba(255,255,255,0.1);
+}
+
+/* Banner video right side */
+.heirloom-banner-video {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 50%;
+    object-fit: cover;
+    z-index: 1;
+
+}
+
+.heirloom-banner-img {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 45%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+
+
+@media (max-width: 900px) {
+    .heirloom-banner {
+        padding: 90px var(--container-pad-mobile) 0;
+    }
+
+    .heirloom-banner-content {
+        padding: 28px 24px;
+    }
+
+    .heirloom-banner-title {
+        font-size: 2rem;
+    }
+
+    .heirloom-banner-img,
+    .heirloom-banner-video {
+        display: none;
+    }
+
+    .heirloom-banner-inner::after {
+        display: none;
+    }
+}
+
+.heirloom-banner-inner::after {
+    content: ;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 55%;
+    background: #0A352B;
+    z-index: 1;
+    clip-path: polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%);
+}
+
+.heirloom-new-badge {
+    color: #f5c542;
+    font-weight: 700;
+    font-family: var(--font-body);
+    font-size: inherit;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* --- Mobile Popup --- */
+.heirloom-popup-overlay {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .heirloom-banner {
+        display: none;
+    }
+
+    .heirloom-popup-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0,0,0,0.6);
+        z-index: 500;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .heirloom-popup-overlay.active {
+        display: flex;
+    }
+
+    .heirloom-popup {
+        background: #0A352B;
+        color: #fff;
+        padding: 40px 28px;
+        margin: 20px;
+        border-radius: 12px;
+        text-align: center;
+        position: relative;
+        max-width: 360px;
+    }
+
+    .heirloom-popup-close {
+        position: absolute;
+        top: 12px;
+        right: 16px;
+        font-size: 28px;
+        color: rgba(255,255,255,0.6);
+        cursor: pointer;
+        line-height: 1;
+    }
+
+    .heirloom-popup-label {
+        font-family: var(--font-body);
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        color: rgba(255,255,255,0.8);
+        margin-bottom: 12px;
+    }
+
+    .heirloom-popup-title {
+        font-family: var(--font-display);
+        font-size: 2rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        line-height: 1.1;
+        margin-bottom: 12px;
+    }
+
+    .heirloom-popup-sub {
+        font-family: var(--font-body);
+        font-size: 14px;
+        color: rgba(255,255,255,0.8);
+        margin-bottom: 24px;
+    }
+
+    .heirloom-popup-cta {
+        display: inline-block;
+        padding: 14px 32px;
+        border: 1.5px solid rgba(255,255,255,0.5);
+        color: #fff;
+        font-family: var(--font-body);
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        transition: background 0.3s;
+    }
+
+    .heirloom-popup-cta:hover {
+        background: rgba(255,255,255,0.1);
+    }
+}

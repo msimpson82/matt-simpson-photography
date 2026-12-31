@@ -1,6 +1,10 @@
 baseURL = 'https://mattsimpson.photography/'
-languageCode = 'en-us'
+defaultContentLanguage = 'en'
 title = 'Matt Simpson Photography | Louisville Headshot & Branding Photographer'
+
+ignoreLogs = ['deprecated']
+
+disableKinds = ['taxonomy', 'term']
 
 [markup.goldmark.renderer]
   unsafe = true
