@@ -26,7 +26,7 @@
       "filename": "louisville_actress_headshot.jpg",
       "alt": "louisville+actress+headshot",
       "path": "/images/",
-      "order": 10,
+      "order": 11,
       "active": true
     },
     {
@@ -47,49 +47,49 @@
       "filename": "social_media_influencer.jpg",
       "alt": "Louisville, KY influencer headshot",
       "path": "/images/",
-      "order": 8,
+      "order": 9,
       "active": true
     },
     {
       "filename": "gh-1784941758912.jpg",
       "alt": "Louisville Professional Headshots",
       "path": "/images/",
-      "order": 14,
+      "order": 16,
       "active": true
     },
     {
       "filename": "louisville kentucky CEO headshot.jpg",
       "alt": "Louisville kentucky CEO headshot",
       "path": "/images/",
-      "order": 15,
+      "order": 17,
       "active": true
     },
     {
       "filename": "louisville_headshot_doctors.jpg",
       "alt": "Headshots for Doctors in Louisville",
       "path": "/images/",
-      "order": 9,
+      "order": 10,
       "active": true
     },
     {
       "filename": "louisville_kentucky_professional_headshot.jpg",
       "alt": "Louisville KY web designer needed photography.",
       "path": "/images/",
-      "order": 16,
+      "order": 18,
       "active": true
     },
     {
       "filename": "gh-1772469897042.jpg",
       "alt": "gh-1772469897042.jpg",
       "path": "/images/",
-      "order": 12,
+      "order": 14,
       "active": true
     },
     {
       "filename": "professional-headshot-woman-louisville-ky.jpg",
       "alt": "Professional headshot of a woman in a black blazer \u2014 Louisville, KY headshot photographer",
       "path": "/images/",
-      "order": 13,
+      "order": 15,
       "active": true
     },
     {
@@ -103,12 +103,26 @@
       "filename": "professional-headshot-in-louisville-kentucky.jpg",
       "alt": "professional-headshot-in-louisville-kentucky",
       "path": "/images/",
-      "order": 7,
+      "order": 8,
       "active": true
     },
     {
       "filename": "actors-headshot-in-louisville-kentucky.jpg",
       "alt": "actors-headshot-in-louisville-kentucky",
+      "path": "/images/",
+      "order": 13,
+      "active": true
+    },
+    {
+      "filename": "headshot-louisville-corporate-a.jpg",
+      "alt": "Professional headshot \u2014 Louisville KY corporate photographer",
+      "path": "/images/",
+      "order": 7,
+      "active": true
+    },
+    {
+      "filename": "headshot-louisville-corporate-b.jpg",
+      "alt": "Professional corporate headshot \u2014 Louisville Kentucky",
       "path": "/images/",
       "order": 11,
       "active": true
